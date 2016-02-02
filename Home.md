@@ -1,1 +1,1 @@
-Welcome to the git_practice wiki!
+Nesto, nema veze sta!
