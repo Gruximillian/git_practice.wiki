@@ -1,2 +1,2 @@
-Sidebar se takodje pojavljuje na svakoj strani.
-Dogar je za meni navogaciju kroz wiki.
+Sidebar se takodje pojavljuje na svakoj strani.  
+Dobar je za meni navigaciju kroz wiki.
