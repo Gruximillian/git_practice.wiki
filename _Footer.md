@@ -1,0 +1,1 @@
+Futer se pojavljuje na svakoj strani.
